@@ -1,0 +1,18 @@
+h1 {
+  color: aqua;
+  background-color: midnightblue;
+}
+body {
+  background-color: grey;
+}
+button {
+  background-color: darkgreen;
+  color: white;
+}
+table {
+  background-color: cadetblue;
+}
+p {
+  color: red;
+  background-color: bisque;
+}
