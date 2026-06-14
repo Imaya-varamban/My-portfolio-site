@@ -1,18 +1,50 @@
-h1 {
-  color: aqua;
-  background-color: midnightblue;
+nav ul {
+  display: flex;
+  list-style: none;
+  padding: 6px;
+  
 }
-body {
-  background-color: grey;
+nav ul li {
+  margin: 10px;
 }
-button {
-  background-color: darkgreen;
+a:link, a:visited{
+  color: deeppink;
+}
+a:hover{
+  color: rebeccapurple;
+}
+
+nav ul li a:link,nav ul li a:visited {
+  text-decoration-line: none;
+  color: black;
+ 
+  padding: 8px;
+  background-color: orangered;
+  
+}
+nav ul li a:hover {
+  background-color: yellow;
+}
+html {
+  font-size: 18px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  padding: 10px 15px;
+  background-color: rgb(183, 243, 223);
+  
+}
+footer {
+  background-color: black;
   color: white;
+  margin: 0px;
+  font-size: 14px;
+  padding: 15px;
 }
-table {
-  background-color: cadetblue;
+nav{
+  
+  background-color: darkcyan;
+  
 }
-p {
-  color: red;
-  background-color: bisque;
+#postscript{
+  color: blue;
+
 }
